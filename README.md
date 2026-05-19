@@ -1,22 +1,20 @@
-# Aplikasi Katalog Produk E-Commerce Flutter
+# E-Commerce Product Catalog Flutter App
 
-Aplikasi katalog produk yang modern, interaktif, dan responsif yang dibangun menggunakan Flutter. Aplikasi ini menampilkan 30 produk premium dalam 6 kategori teknologi dengan fitur pencarian real-time, filter dinamis, tata letak kustom, dan tampilan kartu UI melayang (*floating card*) yang bersih dan elegan.
+Aplikasi katalog produk yang dibuat menggunakan Flutter. Aplikasi ini menampilkan 30 produk dalam 6 kategori teknologi dengan filter dan tampilan *floating card* yang bersih dan elegan.
 
 ---
 
 ## 🚀 Fitur Utama
 
 * **Filter Kategori Dinamis**: Menu horizontal yang dapat digeser (scrollable) untuk menyaring produk secara instan berdasarkan kategorinya (*Semua, HP, Tablet, Laptop, Mouse, Keyboard, Headset*).
-* **Pencarian Produk Real-time**: Kolom pencarian reaktif di bagian atas untuk menyaring produk berdasarkan nama atau kata kunci secara instan.
-* **Kartu UI Efek Melayang Premium**: Desain kartu dengan bayangan lembut (*box shadow*), ukuran teks proporsional, informasi harga coret, serta lencana diskon yang terletak rapi di sebelah kanan.
-* **Optimalisasi Aset Gambar Lokal**: Memetakan 30 aset lokal (.png, .webp, .jpg, .jpeg) dengan pengaturan `BoxFit.contain` untuk menghindari pemotongan gambar serta mencegah masalah *double-encoding* pada Flutter Web.
+* **Floating Card UI**: Desain card dengan *box shadow*, ukuran teks proporsional, informasi harga diskon, serta lencana diskon yang terletak rapi di sebelah kanan.
 * **Estetika Desain Modern**: Menggunakan skema warna aksen biru muda/langit, hierarki tipografi yang jelas, serta jarak (*spacing*) yang rapi untuk kenyamanan mata pengguna.
 
 ---
 
 ## 🛠️ Implementasi Widget Fundamental
 
-Proyek ini telah menerapkan widget-widget fundamental Flutter sesuai spesifikasi wajib:
+Proyek ini telah menerapkan widget-widget fundamental Flutter:
 1. **`Column`**: Digunakan untuk menyusun elemen antarmuka secara vertikal (seperti struktur utama halaman katalog, susunan teks nama produk, dan harga).
 2. **`Row`**: Digunakan untuk menyusun elemen secara horizontal (seperti kolom pencarian, tata letak harga saat ini dengan harga asli, serta posisi lencana diskon).
 3. **`ListView`**:
@@ -41,12 +39,12 @@ assets/
 
 ---
 
-## 🏁 Panduan Memulai
+## 🏁 Panduan
 
 Ikuti langkah-langkah di bawah ini untuk menjalankan proyek ini di perangkat lokal Anda:
 
 ### Prasyarat
-* Pastikan Anda telah menginstal **Flutter SDK** (versi `^3.9.2` atau lebih baru).
+* Pastikan telah menginstal **Flutter SDK** (versi `^3.9.2` atau lebih baru).
 * Browser web (Google Chrome/Microsoft Edge) atau emulator/perangkat fisik yang terhubung.
 
 ### Menjalankan Aplikasi
@@ -58,13 +56,17 @@ Ikuti langkah-langkah di bawah ini untuk menjalankan proyek ini di perangkat lok
    ```
 
 2. **Jalankan Aplikasi**
-   Mulai aplikasi dalam mode debug di Chrome (atau perangkat pilihan Anda):
+   Mulai aplikasi :
    ```bash
    flutter run
    ```
-   Ketik angka `[2]` untuk memilih **Chrome** atau pilih perangkat aktif Anda lainnya.
+   Pilih perangkat aktif.
 
 3. **Uji Coba & Interaksi**
-   * Gunakan **Kolom Pencarian** untuk mencari produk gadget tertentu.
    * Klik **Kategori Produk** di bagian atas untuk menyaring katalog secara dinamis.
    * Rasakan kehalusan transisi visual dan efek bayangan kartu produk!
+
+---
+
+## 👤 Author
+Felix Madison - 2026
